@@ -1,0 +1,23 @@
+services:
+  airflow:
+    build: .
+    command: standalone
+    environment:
+      AIRFLOW_HOME: /opt/airflow
+      AIRFLOW__CORE__DAGS_FOLDER: /project/dags
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__EXECUTOR: SequentialExecutor
+      AIRFLOW__CORE__DAG_RUN_CONF_OVERRIDES_PARAMS: "true"
+      DEMO_EVIDENCE_DIR: /opt/airflow/demo-evidence
+      WAREHOUSE_PATH: /opt/airflow/warehouse/population.duckdb
+      DBT_TARGET_PATH: /opt/airflow/dbt-target
+      DBT_LOG_PATH: /opt/airflow/dbt-logs
+      DBT_SEND_ANONYMOUS_USAGE_STATS: "false"
+      PYTHONDONTWRITEBYTECODE: "1"
+    volumes:
+      - airflow_data:/opt/airflow
+      - .:/project:ro
+    ports:
+      - "127.0.0.1:${AIRFLOW_UI_PORT:-18080}:8080"
+volumes:
+  airflow_data:

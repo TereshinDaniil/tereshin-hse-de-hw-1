@@ -1,0 +1,7 @@
+name: population
+version: '1.0'
+config-version: 2
+profile: population
+models:
+  population:
+    +materialized: view

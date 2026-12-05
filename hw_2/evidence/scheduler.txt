@@ -1,0 +1,7 @@
+run_id            task_id           state  
+----------------  ----------------  -------
+scheduler-demo-a  stage_snapshot    success
+scheduler-demo-a  build_dbt_models  success
+scheduler-demo-a  check_input       success
+scheduler-demo-a  apply_scd2        success
+scheduler-demo-a  check_history     success

@@ -1,0 +1,9 @@
+run_id=manual__2026-12-05T08:16:15.071757+00:00   batch_id=bad   state=failed
+RAW batch=bad rows=30 sha256=c93f2faa27278d57d37e970abe08845241bfdc83ed75da7679da2d65cc2091a7
+08:16:16  1 of 2 OK created sql view model ods.unpacked .................................. [OK in 0.03s]
+08:16:16  2 of 2 OK created sql view model ods.typed_population .......................... [OK in 0.02s]
+08:16:16  Done. PASS=2 WARN=0 ERROR=0 SKIP=0 TOTAL=2
+08:16:17  1 of 2 FAIL 1 unique_observation ............................................... [FAIL 1 in 0.02s]
+08:16:17  2 of 2 FAIL 1 valid_observation ................................................ [FAIL 1 in 0.01s]
+08:16:17  Done. PASS=0 WARN=0 ERROR=2 SKIP=0 TOTAL=2
+[2026-12-05T11:16:17.477+0300] {taskinstance.py:1226} INFO - Marking task as FAILED. dag_id=world_bank_population, task_id=check_input, run_id=manual__2026-12-05T08:16:15.071757+00:00, execution_date=20261205T081615, start_date=, end_date=20261205T081617

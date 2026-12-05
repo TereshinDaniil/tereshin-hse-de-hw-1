@@ -1,0 +1,11 @@
+run_id=manual__2026-12-05T08:16:06.329674+00:00   batch_id=a   state=success
+RAW batch=a rows=26 sha256=bdc3bde1beaf1b9dc3034995e8dc83faf72b064aaa4766dc98d24869c954a006
+08:16:07  1 of 2 OK created sql view model ods.unpacked .................................. [OK in 0.03s]
+08:16:07  2 of 2 OK created sql view model ods.typed_population .......................... [OK in 0.01s]
+08:16:07  Done. PASS=2 WARN=0 ERROR=0 SKIP=0 TOTAL=2
+08:16:08  1 of 2 PASS unique_observation ................................................. [PASS in 0.02s]
+08:16:08  2 of 2 PASS valid_observation .................................................. [PASS in 0.01s]
+08:16:08  Done. PASS=2 WARN=0 ERROR=0 SKIP=0 TOTAL=2
+AUDIT batch=a overlapping_intervals=0 snapshot_differences=0
+ODS batch=a insert=26 update=0 delete=0
+AUDIT batch=a overlapping_intervals=0 snapshot_differences=0

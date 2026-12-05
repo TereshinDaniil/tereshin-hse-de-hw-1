@@ -1,0 +1,200 @@
+[
+  {
+    "batch": "a",
+    "run_id": "manual__2026-12-05T08:16:06.329674+00:00",
+    "state": "success",
+    "tasks": {
+      "stage_snapshot": "success",
+      "build_dbt_models": "success",
+      "check_input": "success",
+      "apply_scd2": "success",
+      "check_history": "success"
+    },
+    "edges": [
+      [
+        "apply_scd2",
+        "check_history"
+      ],
+      [
+        "build_dbt_models",
+        "check_input"
+      ],
+      [
+        "check_input",
+        "apply_scd2"
+      ],
+      [
+        "stage_snapshot",
+        "build_dbt_models"
+      ]
+    ],
+    "raw_rows": 26,
+    "current_rows": 26,
+    "unique_keys": 26,
+    "versions": 26,
+    "history_sha256": "8423daa315c4ec17feec6c61c12da129933a14a6dfd839f88bee3412a8d483e3",
+    "applied": [
+      "a"
+    ],
+    "BRA_2015": [
+      [
+        201675532,
+        "2026-11-01 00:00:00+00:00",
+        null
+      ]
+    ]
+  },
+  {
+    "batch": "b",
+    "run_id": "manual__2026-12-05T08:16:09.346603+00:00",
+    "state": "success",
+    "tasks": {
+      "stage_snapshot": "success",
+      "build_dbt_models": "success",
+      "check_input": "success",
+      "apply_scd2": "success",
+      "check_history": "success"
+    },
+    "edges": [
+      [
+        "apply_scd2",
+        "check_history"
+      ],
+      [
+        "build_dbt_models",
+        "check_input"
+      ],
+      [
+        "check_input",
+        "apply_scd2"
+      ],
+      [
+        "stage_snapshot",
+        "build_dbt_models"
+      ]
+    ],
+    "raw_rows": 55,
+    "current_rows": 29,
+    "unique_keys": 29,
+    "versions": 31,
+    "history_sha256": "8b3b9033d1ea28c595c9aa018139b1c7376f34489e86895863fc77d892be3e85",
+    "applied": [
+      "a",
+      "b"
+    ],
+    "BRA_2015": [
+      [
+        201675532,
+        "2026-11-01 00:00:00+00:00",
+        "2026-12-01 00:00:00+00:00"
+      ],
+      [
+        201676532,
+        "2026-12-01 00:00:00+00:00",
+        null
+      ]
+    ]
+  },
+  {
+    "batch": "b",
+    "run_id": "manual__2026-12-05T08:16:12.346799+00:00",
+    "state": "success",
+    "tasks": {
+      "stage_snapshot": "success",
+      "build_dbt_models": "success",
+      "check_input": "success",
+      "apply_scd2": "success",
+      "check_history": "success"
+    },
+    "edges": [
+      [
+        "apply_scd2",
+        "check_history"
+      ],
+      [
+        "build_dbt_models",
+        "check_input"
+      ],
+      [
+        "check_input",
+        "apply_scd2"
+      ],
+      [
+        "stage_snapshot",
+        "build_dbt_models"
+      ]
+    ],
+    "raw_rows": 55,
+    "current_rows": 29,
+    "unique_keys": 29,
+    "versions": 31,
+    "history_sha256": "8b3b9033d1ea28c595c9aa018139b1c7376f34489e86895863fc77d892be3e85",
+    "applied": [
+      "a",
+      "b"
+    ],
+    "BRA_2015": [
+      [
+        201675532,
+        "2026-11-01 00:00:00+00:00",
+        "2026-12-01 00:00:00+00:00"
+      ],
+      [
+        201676532,
+        "2026-12-01 00:00:00+00:00",
+        null
+      ]
+    ]
+  },
+  {
+    "batch": "bad",
+    "run_id": "manual__2026-12-05T08:16:15.071757+00:00",
+    "state": "failed",
+    "tasks": {
+      "stage_snapshot": "success",
+      "build_dbt_models": "success",
+      "check_input": "failed",
+      "apply_scd2": "upstream_failed",
+      "check_history": "upstream_failed"
+    },
+    "edges": [
+      [
+        "apply_scd2",
+        "check_history"
+      ],
+      [
+        "build_dbt_models",
+        "check_input"
+      ],
+      [
+        "check_input",
+        "apply_scd2"
+      ],
+      [
+        "stage_snapshot",
+        "build_dbt_models"
+      ]
+    ],
+    "raw_rows": 85,
+    "current_rows": 29,
+    "unique_keys": 29,
+    "versions": 31,
+    "history_sha256": "8b3b9033d1ea28c595c9aa018139b1c7376f34489e86895863fc77d892be3e85",
+    "applied": [
+      "a",
+      "b"
+    ],
+    "BRA_2015": [
+      [
+        201675532,
+        "2026-11-01 00:00:00+00:00",
+        "2026-12-01 00:00:00+00:00"
+      ],
+      [
+        201676532,
+        "2026-12-01 00:00:00+00:00",
+        null
+      ]
+    ]
+  }
+]

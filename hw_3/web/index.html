@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Численность населения</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/dashboard.js" defer></script>
+</head>
+<body>
+<main>
+<header>
+  <div><h1>Численность населения</h1><p>Бразилия, Китай и Индия · оценки Всемирного банка</p></div>
+  <div class="filters">
+    <label>Страна<select id="country"><option value="ALL">Все страны</option><option value="BRA">Бразилия</option><option value="CHN">Китай</option><option value="IND">Индия</option></select></label>
+    <label>Год<select id="year"></select></label>
+  </div>
+</header>
+<p id="status" role="status"></p>
+<section class="kpi" aria-labelledby="kpi-label">
+  <h2 id="kpi-label">Население в выбранном году</h2>
+  <output id="kpi">—</output>
+  <p id="coverage"></p>
+</section>
+<section>
+  <h2>Динамика населения</h2>
+  <p>Млн человек, с 2015 года по выбранный год</p>
+  <div id="legend"></div>
+  <svg id="trend" viewBox="0 0 1010 270" role="img" aria-label="Динамика населения по странам"></svg>
+</section>
+<section>
+  <h2>Сравнение за <span id="shown-year"></span> год</h2>
+  <div class="table-wrap">
+  <table><thead><tr><th>Страна</th><th>Население, чел.</th><th>Прирост, чел.</th><th>Прирост, %</th></tr></thead><tbody id="comparison"></tbody></table>
+  </div>
+  <p>Прирост рассчитан к предыдущему календарному году. «—» означает отсутствие базы для сравнения.</p>
+</section>
+</main>
+</body>
+</html>

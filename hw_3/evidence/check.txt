@@ -1,0 +1,51 @@
+[
+  {
+    "snapshot": "ods_a.csv",
+    "rows": 26,
+    "unique_keys": 26,
+    "changed_keys": 26,
+    "written_rows": 26,
+    "sha256": "822462997b98dfca757e7fbc1f2065130c382dc170e031d8d7c1ec5b11662809",
+    "checks": [
+      "unique_required_and_coverage",
+      "reconcile_with_ods"
+    ]
+  },
+  {
+    "snapshot": "ods_b.csv",
+    "rows": 29,
+    "unique_keys": 29,
+    "changed_keys": 6,
+    "written_rows": 8,
+    "sha256": "91ae4316db9848cc964bb37d10614a8c421a415f3d4af9373975c5e673500349",
+    "checks": [
+      "unique_required_and_coverage",
+      "reconcile_with_ods"
+    ]
+  },
+  {
+    "snapshot": "ods_b.csv",
+    "rows": 29,
+    "unique_keys": 29,
+    "changed_keys": 0,
+    "written_rows": 0,
+    "sha256": "91ae4316db9848cc964bb37d10614a8c421a415f3d4af9373975c5e673500349",
+    "checks": [
+      "unique_required_and_coverage",
+      "reconcile_with_ods"
+    ]
+  }
+]
+┌──────────────┬──────────────┬───────┬────────────┬─────────────────────┬───────────────┬────────────────────┐
+│ country_code │ country_name │ year  │ population │ previous_population │ change_people │     change_pct     │
+│   varchar    │   varchar    │ int16 │   int64    │        int64        │     int64     │       double       │
+├──────────────┼──────────────┼───────┼────────────┼─────────────────────┼───────────────┼────────────────────┤
+│ BRA          │ Brazil       │  2015 │  201676532 │                NULL │          NULL │               NULL │
+│ BRA          │ Brazil       │  2016 │  203218114 │           201676532 │       1541582 │ 0.7643834335667771 │
+│ CHN          │ China        │  2017 │ 1396215000 │                NULL │          NULL │               NULL │
+│ IND          │ India        │  2018 │ 1374659064 │          1359657400 │      15001664 │ 1.1033414741095808 │
+│ IND          │ India        │  2019 │ 1389030312 │          1374659064 │      14371248 │ 1.0454408934083164 │
+└──────────────┴──────────────┴───────┴────────────┴─────────────────────┴───────────────┴────────────────────┘
+
+Duplicate ODS key rejected
+All checks passed.
